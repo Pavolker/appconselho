@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Defina variáveis de ambiente no painel da Netlify (Site settings → Build & deploy → Environment):
+# - CONTACT_WEBHOOK_URL
+# - GEMINI_API_KEY (se vier a ser usado)

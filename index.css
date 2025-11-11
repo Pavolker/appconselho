@@ -1,0 +1,40 @@
+/* Animações utilitárias ausentes do Tailwind CDN */
+
+@keyframes fade-in-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-down {
+  animation: fade-in-down 600ms ease-out both;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 600ms ease-out both;
+}
+
+/* Utilitários de atraso para animação */
+.delay-200 { animation-delay: 200ms; }
+.delay-500 { animation-delay: 500ms; }
+
+/* Compensação de navegação por âncoras para header fixo */
+section[id] {
+  scroll-margin-top: 100px;
+}
